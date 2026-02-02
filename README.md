@@ -1,0 +1,1 @@
+This is my first GitHub project and the beginning of my developer journey. Built to practice core programming concepts and GitHub workflow. Learning, improving, and building better projects every day.
